@@ -75,7 +75,7 @@ export const STEP_CLAIMS: Record<number, StepClaims> = {
   27: { claims: [F('LIMBO-14', 'every target on the 2-dp grid within [1.01, max_target]; the 250,000 maximum profit (limboConfig.json of 2026-08-21) and advertised-max playability printed; the maximum profit disclosed as implied by the config rule, not served as a field there; minimum legal target disclosed')] },
   28: { claims: [F('LIMBO-15', 'Phase A per declared decade (PHASE_A_DECADES from TARGET_RANGE) ≥ 50, minimum target placed, asserted against the plan in code')] },
   29: { claims: [P('LIMBO-16', 'the capture carries a balance field only on 163 SAMPLED wallet envelopes: each leg\'s balance moves by exactly its delta, debit = −amount, credit = amount_won iff won, rakeback = 0.001 × amount — all exact; a consecutive-bet balance ledger was not captured (capture design), so the consecutive-delta half cannot be asserted')] },
-  30: { claims: [F('LIMBO-22', 'KS against P(R >= x) = 1/x and lag-1 serial on 1/R; informational (profile policy INFORMATIONAL, Mike 2026-09-29): a deviation is reported as INFO, never counted as a flag, never bears the verdict; reachable (mutation M30)')] },
+  30: { claims: [F('LIMBO-22', 'KS against P(R >= x) = 1/x and lag-1 serial on 1/R; informational (profile policy INFORMATIONAL, adopted 2026-09-29): a deviation is reported as INFO, never counted as a flag, never bears the verdict; reachable (mutation M30)')] },
 };
 
 export const NOT_APPLICABLE: Array<{ id: string; reason: string }> = [];
@@ -86,7 +86,7 @@ export const PACKAGE_CHECKS: Array<{ id: string; artifact: string; coverage: Cov
       + '(framework games/limbo/ALGORITHM.md, commit 48f91a4), by an implementer who never opened Duel\'s code; Duel\'s '
       + 'published Verify-tab code is run as a second check, not used as the source. Through v1.1.0 src/rng.ts was a port '
       + 'of that code and cited 8 of its lines (OPERATOR_SOURCE_CITES); the port and the citation table are gone. Duel\'s own Limbo '
-      + 'Verify-tab code, pasted by Paulo from duel.com Verify tab 2026-09-26, is vendored verbatim at '
+      + 'Verify-tab code, pasted by ProvablyFair.org from duel.com Verify tab 2026-09-26, is vendored verbatim at '
       + 'evidence/verify-tab/duel-verify-tab-limbo-2026-09-26.js (E10, SHA-256 be694474…, never edited) and pinned with its runner in '
       + 'src/operator-verifier.ts. The asserts: (1) "unit tests reproduce at least one captured bet … against the operator\'s '
       + 'published algorithm" — tests/limbo/OperatorSourceTests.ts EXECUTES the pinned file with only its four "User input values" filled in '

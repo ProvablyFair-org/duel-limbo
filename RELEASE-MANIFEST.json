@@ -2,7 +2,7 @@
   "auditId": "PF-2026-DL11",
   "game": "limbo",
   "casino": "duel",
-  "release": "v1.2.2",
+  "release": "v1.2.3",
   "framework": "1.1",
   "simulation": {
     "seeding": "pinned",
@@ -31,7 +31,7 @@
     "outputs/determinism-log.json": "cc52b48e1bb1bc37a962b7fd90d19e7671f593cf8659637591b9c9579b581c6c",
     "outputs/capture-power.json": "4aa3c304278706fb6628442fe5727416431e5457809f359770d53597f6d6a5ef",
     "outputs/rtp-convergence.html": "203df3b6da90d6902ab2c9f12a2a9702033beb698555860ee0d9cfb5ed2d1ac9",
-    "outputs/verification-results.json": "30a0bf1383a4b09f5aca4774d38d68b63864b17749ac3c991686b9b5de606d5c",
+    "outputs/verification-results.json": "64af689c4b05afbc7617895ad86658ca087aa2ea4b5a51aed4d374ed1b0d5146",
     "outputs/rtp-claim-table.json": "e26e7b2bfbf41985e18cf8cc21c34db8d220eb1f48892a5f366e79f7c9ab939b",
     "evidence/E12-limbo-config-2026-10-05.json": "ce36245867f930f5587e4ca71d4e2ace5c082dd660c4c6574c888f8fa162eb18",
     "evidence/E12-limbo-config-2026-10-05.json.meta.json": "b27f4a9588b68d8e4d01b2a7b443ed2e23ad77f17df3dad9c149adebb8ad5136"
@@ -54,7 +54,7 @@
     "stage": "production",
     "qualifier": null
   },
-  "supersedes": "v1.2.1",
+  "supersedes": "v1.2.2",
   "signature": "SHA256:gEujiJm2pRyq7lQsfYQfQ1r97H/J7GdaKHbOW8GtikY",
   "falsifiability": {
     "registry": "tests/mutations.json",

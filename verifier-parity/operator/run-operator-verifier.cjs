@@ -9,7 +9,7 @@
  *
  * jobs: { rounds: [{ id, inputs: { <name>: <value>, … } }] }   (names = the file's own input constants)
  *
- * WHAT RUNS. evidence/verify-tab/duel-verify-tab-limbo-2026-09-26.js, pasted by Paulo from the Verify
+ * WHAT RUNS. evidence/verify-tab/duel-verify-tab-limbo-2026-09-26.js, pasted by ProvablyFair.org from the Verify
  * tab on 2026-09-26. The file on disk is never edited (its SHA-256 is pinned in src/operator-verifier.ts
  * and checked by the caller before this runner starts).
  *

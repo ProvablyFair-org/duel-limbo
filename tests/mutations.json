@@ -151,7 +151,7 @@
     "repin": [
       {
         "file": "src/operator-verifier.ts",
-        "find": "6d094ef0bddbca4493466f7310dcf7ba34770d5262243d8c70ca999597e6ca06",
+        "find": "3cb92b99699ad0ab4158c0e6288fe6f5d216e53a2c66e4f25fbc5adb4f845a30",
         "hashOf": "verifier-parity/operator/run-operator-verifier.cjs"
       }
     ]

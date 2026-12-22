@@ -43,13 +43,13 @@ export const OPERATOR_VERIFIER_RUNNER = 'verifier-parity/operator/run-operator-v
 /** Package-relative path → SHA-256 of the exact bytes. */
 export const OPERATOR_VERIFIER_PINS: Readonly<Record<string, string>> = Object.freeze({
   'evidence/verify-tab/duel-verify-tab-limbo-2026-09-26.js': 'be69447465682f2b5fd674ead1cd55eab6d9d89e26b8a5a46a0c600898d62bd1',
-  'verifier-parity/operator/run-operator-verifier.cjs':      '6d094ef0bddbca4493466f7310dcf7ba34770d5262243d8c70ca999597e6ca06',
+  'verifier-parity/operator/run-operator-verifier.cjs':      '3cb92b99699ad0ab4158c0e6288fe6f5d216e53a2c66e4f25fbc5adb4f845a30',
 });
 
 export const OPERATOR_VERIFIER_PROVENANCE = Object.freeze({
-  copiedBy: 'Paulo',
+  copiedBy: 'ProvablyFair.org',
   copiedOn: '2026-09-26',
-  from: 'pasted by Paulo from duel.com Verify tab 2026-09-26 (duel.com → Provably Fair → Verify, game Limbo, code panel)',
+  from: 'pasted by ProvablyFair.org from duel.com Verify tab 2026-09-26 (duel.com → Provably Fair → Verify, game Limbo, code panel)',
   savedAs: OPERATOR_VERIFIER_FILE,
   sha256: 'be69447465682f2b5fd674ead1cd55eab6d9d89e26b8a5a46a0c600898d62bd1',
   bytes: 2763,
